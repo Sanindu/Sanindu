@@ -1,5 +1,5 @@
 ### Hey 👋  I'm  Sanindu  :wink:
-### Portfolio - https://sanindu.github.io/myportfolio/
+### Portfolio - https://sanindu.github.io/pf/
 
  
 <br/> My background is in software engineering and its applications, exploring innovative solutions to problems. Always looking for opportunities to collaborate on projects that push the boundaries of technology and research.
